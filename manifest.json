@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "ViewCountRestorer",
+  "version": "1.0.0",
+  "description": "Brings the view count back to posts in your X feed, so you don't have to open each post to see how many views it has.",
+  "homepage_url": "https://github.com/K4SDev/ViewCountRestorer",
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
